@@ -1,6 +1,6 @@
 Halt and cook these good eats! 
 
 
-# Entree
+# Entrees
 
 # Cocktails 

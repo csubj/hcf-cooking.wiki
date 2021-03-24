@@ -3,7 +3,8 @@ Basically Street Tacos.
 ```
 Prep: 10 min
 Cook: 30 min
-Equipment: Cutting Board, Pan, Baking Sheet
+Equipment: Cutting Board, Pan, Baking Sheet, 2 bowls, Zester
+Givens: Olive Oil, Salt, Pepper
 ```
 ### Ingredients: 
 ```

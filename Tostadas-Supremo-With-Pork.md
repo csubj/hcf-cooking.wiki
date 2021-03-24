@@ -3,13 +3,14 @@ Basically Street Tacos.
 ```
 Prep: 10 min
 Cook: 30 min
+Feeds: 2
 Equipment: Cutting Board, Pan, Baking Sheet, 2 bowls, Zester
 Givens: Olive Oil, Salt, Pepper
 ```
 ### Ingredients: 
 ```
 10-20oz Pork
-1 Package Flour Tortillas 
+1 Package Flour Tortillas (the small kind)
 1 Yellow Onion
 1 Tomato (Roma if possible)
 1 Poblano Pepper, (or Green Pepper)
